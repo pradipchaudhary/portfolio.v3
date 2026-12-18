@@ -1,10 +1,12 @@
 # Modern Full Stack Developer Portfolio (portfolio.v3)
 
-Portfolio v3 is the third generation of my personal developer portfolio, designed to showcase my technical expertise, engineering projects, professional experience, and continuous learning journey in modern web development.
+Portfolio v3 is the latest evolution of my personal developer portfolio, built to showcase my technical expertise, software engineering projects, professional experience, and continuous growth in modern web development.
 
 ![Portfolio Banner](https://www.pradipchaudhary.com.np/images/screenshot.png)
 
-Built with a strong focus on performance, accessibility, SEO, and user experience, this portfolio reflects the standards I apply when developing production-ready applications. The website serves as a central hub where recruiters, hiring managers, clients, and fellow developers can explore my work, technical skills, open-source contributions, and software engineering approach.
+Designed with a strong emphasis on performance, accessibility, SEO, maintainability, and user experience, this portfolio demonstrates my approach to building modern, scalable, and user-focused web applications.
+
+More than just a personal website, it serves as a central place for recruiters, hiring managers, clients, and fellow developers to explore my work, discover my technical capabilities, and understand how I approach solving real-world development challenges.
 
 ---
 
