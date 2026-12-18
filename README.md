@@ -10,31 +10,31 @@ More than just a personal website, it serves as a central place for recruiters, 
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 Hi, I'm Pradip Chaudhary — a Full Stack Developer and aspiring Software Engineer passionate about building scalable, high-performance web applications.
 
 My primary expertise includes:
 
-- ⚛️ React.js & Next.js
-- 📘 TypeScript & JavaScript
-- 🎨 Tailwind CSS & Modern UI Development
-- 🚀 Node.js & Express.js
-- 🗄️ MongoDB & Database Design
-- 🔍 SEO & Web Performance Optimization
-- ☁️ Deployment, CI/CD & Modern Development Workflows
+- React.js & Next.js
+- TypeScript & JavaScript
+- Tailwind CSS & Modern UI Development
+- Node.js & Express.js
+- MongoDB & Database Design
+- SEO & Web Performance Optimization
+- Deployment, CI/CD & Modern Development Workflows
 
 I enjoy transforming complex problems into intuitive digital experiences through clean architecture, maintainable code, and thoughtful design. My goal is to build software that is not only functional but also fast, accessible, and impactful.
 
 ---
 
-## 🔗 Live Website
+## Live Website
 
 👉 [Visit My Portfolio →](https://www.pradipchaudhary.com.np)
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 - ✅ Built with **React**, **TypeScript**, and **Tailwind CSS**
 - 📱 Fully responsive and optimized for mobile, tablet, and desktop
